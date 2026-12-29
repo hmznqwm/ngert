@@ -1,0 +1,89 @@
+{
+  "code": "suratPengantar",
+  "name": "Surat Pengantar Warga",
+  "description": "Pengantar administrasi KTP, KK, SKCK, atau keperluan ke kelurahan",
+  "fields": [
+    {
+      "key": "letterDate",
+      "label": "Tanggal surat",
+      "fieldType": "text",
+      "placeholder": "Contoh: 4 Desember 2026",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "fullName",
+      "label": "Nama lengkap",
+      "fieldType": "text",
+      "placeholder": "Sesuai KTP",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "nik",
+      "label": "NIK",
+      "fieldType": "number",
+      "placeholder": "16 digit NIK",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "birthPlaceDate",
+      "label": "Tempat, tanggal lahir",
+      "fieldType": "text",
+      "placeholder": "Contoh: Malang, 14 Mei 1992",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "gender",
+      "label": "Jenis kelamin",
+      "fieldType": "select",
+      "placeholder": "Pilih jenis kelamin",
+      "required": true,
+      "options": ["Laki-laki", "Perempuan"]
+    },
+    {
+      "key": "religion",
+      "label": "Agama",
+      "fieldType": "text",
+      "placeholder": "Contoh: Islam",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "occupation",
+      "label": "Pekerjaan",
+      "fieldType": "text",
+      "placeholder": "Contoh: Karyawan Swasta",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "address",
+      "label": "Alamat lengkap",
+      "fieldType": "multiline",
+      "placeholder": "Jalan, nomor rumah, blok",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "purpose",
+      "label": "Keperluan surat",
+      "fieldType": "multiline",
+      "placeholder": "Contoh: Pengurusan perpanjangan KTP / SKCK",
+      "required": true,
+      "options": null
+    }
+  ],
+  "layout": {
+    "headerTitle": "",
+    "headerSubtitle": "",
+    "headerAddress": "",
+    "documentTitle": "SURAT PENGANTAR",
+    "introText": "Yang bertanda tangan di bawah ini Ketua RT {{rtNumber}} / RW {{rwNumber}} Kelurahan/Desa {{villageName}} Kecamatan {{districtName}} {{cityName}}, menerangkan bahwa warga tersebut di bawah ini:",
+    "closingText": "Demikian surat pengantar ini dibuat dengan sebenar-benarnya untuk dapat dipergunakan sebagaimana mestinya.",
+    "signatureTitle": "",
+    "cityLabel": ""
+  }
+}

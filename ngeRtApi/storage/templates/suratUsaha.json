@@ -1,0 +1,73 @@
+{
+  "code": "suratUsaha",
+  "name": "Surat Keterangan Usaha",
+  "description": "Keterangan kepemilikan usaha UMKM warga untuk bank atau perizinan",
+  "fields": [
+    {
+      "key": "letterDate",
+      "label": "Tanggal surat",
+      "fieldType": "text",
+      "placeholder": "Contoh: 4 Desember 2026",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "fullName",
+      "label": "Nama pemilik usaha",
+      "fieldType": "text",
+      "placeholder": "Sesuai KTP",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "nik",
+      "label": "NIK",
+      "fieldType": "number",
+      "placeholder": "16 digit NIK",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "businessName",
+      "label": "Nama usaha",
+      "fieldType": "text",
+      "placeholder": "Contoh: Warung Sembako Berkah",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "businessType",
+      "label": "Bidang usaha",
+      "fieldType": "text",
+      "placeholder": "Contoh: Perdagangan / Kuliner / Jasa",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "businessAddress",
+      "label": "Alamat tempat usaha",
+      "fieldType": "multiline",
+      "placeholder": "Lokasi usaha di lingkungan RT/RW",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "purpose",
+      "label": "Keperluan",
+      "fieldType": "multiline",
+      "placeholder": "Contoh: Pengajuan KUR / NIB / Administrasi Bank",
+      "required": true,
+      "options": null
+    }
+  ],
+  "layout": {
+    "headerTitle": "",
+    "headerSubtitle": "",
+    "headerAddress": "",
+    "documentTitle": "SURAT KETERANGAN USAHA",
+    "introText": "Yang bertanda tangan di bawah ini Ketua RT {{rtNumber}} / RW {{rwNumber}} Kelurahan/Desa {{villageName}} Kecamatan {{districtName}} {{cityName}}, menerangkan bahwa warga kami di bawah ini benar memiliki dan menjalankan usaha:",
+    "closingText": "Demikian surat keterangan usaha ini diberikan untuk dapat dipergunakan sebagaimana mestinya.",
+    "signatureTitle": "",
+    "cityLabel": ""
+  }
+}

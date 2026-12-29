@@ -1,0 +1,89 @@
+{
+  "code": "suratKematian",
+  "name": "Surat Keterangan Kematian",
+  "description": "Laporan awal lingkungan atas wafatnya warga sebelum ke kelurahan",
+  "fields": [
+    {
+      "key": "letterDate",
+      "label": "Tanggal surat",
+      "fieldType": "text",
+      "placeholder": "Contoh: 4 Desember 2026",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "fullName",
+      "label": "Nama almarhum / almarhumah",
+      "fieldType": "text",
+      "placeholder": "Sesuai KTP",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "nik",
+      "label": "NIK",
+      "fieldType": "number",
+      "placeholder": "16 digit NIK",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "gender",
+      "label": "Jenis kelamin",
+      "fieldType": "select",
+      "placeholder": "Pilih jenis kelamin",
+      "required": true,
+      "options": ["Laki-laki", "Perempuan"]
+    },
+    {
+      "key": "age",
+      "label": "Usia",
+      "fieldType": "text",
+      "placeholder": "Contoh: 68 Tahun",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "deathDateTime",
+      "label": "Hari, tanggal & jam wafat",
+      "fieldType": "text",
+      "placeholder": "Contoh: Kamis, 3 Desember 2026 pukul 14.30 WIB",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "deathPlace",
+      "label": "Tempat meninggal",
+      "fieldType": "text",
+      "placeholder": "Contoh: RSUD Saiful Anwar / Rumah Duka",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "deathCause",
+      "label": "Penyebab kematian",
+      "fieldType": "text",
+      "placeholder": "Contoh: Sakit / Usia Lanjut",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "address",
+      "label": "Alamat terakhir",
+      "fieldType": "multiline",
+      "placeholder": "Alamat tempat tinggal di RT/RW",
+      "required": true,
+      "options": null
+    }
+  ],
+  "layout": {
+    "headerTitle": "",
+    "headerSubtitle": "",
+    "headerAddress": "",
+    "documentTitle": "SURAT KETERANGAN KEMATIAN",
+    "introText": "Yang bertanda tangan di bawah ini Ketua RT {{rtNumber}} / RW {{rwNumber}} Kelurahan/Desa {{villageName}} Kecamatan {{districtName}} {{cityName}}, menerangkan bahwa:",
+    "closingText": "Telah meninggal dunia. Demikian surat keterangan kematian ini dibuat untuk pengurusan administrasi ke kelurahan dan instansi terkait.",
+    "signatureTitle": "",
+    "cityLabel": ""
+  }
+}

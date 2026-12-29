@@ -1,0 +1,28 @@
+# Secrets & Signing
+.env
+.env.*
+*.keystore
+*.jks
+key.properties
+
+# Rust (ngeRtApi)
+ngeRtApi/target/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Expo / React Native (ngeRtMobile)
+ngeRtMobile/node_modules/
+ngeRtMobile/.expo/
+ngeRtMobile/dist/
+ngeRtMobile/android/build/
+ngeRtMobile/android/app/build/
+ngeRtMobile/android/.gradle/
+ngeRtMobile/android/local.properties
+ngeRtMobile/.git/
+*.apk
+*.aab
+*.log
+
+ngeRtMobile/.git_bak/

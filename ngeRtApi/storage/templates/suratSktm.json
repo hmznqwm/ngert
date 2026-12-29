@@ -1,0 +1,73 @@
+{
+  "code": "suratSktm",
+  "name": "Surat Keterangan Tidak Mampu",
+  "description": "Pengantar keringanan biaya pendidikan, kesehatan, atau bantuan sosial",
+  "fields": [
+    {
+      "key": "letterDate",
+      "label": "Tanggal surat",
+      "fieldType": "text",
+      "placeholder": "Contoh: 4 Desember 2026",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "fullName",
+      "label": "Nama lengkap",
+      "fieldType": "text",
+      "placeholder": "Sesuai KTP/KK",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "nik",
+      "label": "NIK",
+      "fieldType": "number",
+      "placeholder": "16 digit NIK",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "birthPlaceDate",
+      "label": "Tempat, tanggal lahir",
+      "fieldType": "text",
+      "placeholder": "Contoh: Malang, 10 Maret 1985",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "occupation",
+      "label": "Pekerjaan",
+      "fieldType": "text",
+      "placeholder": "Contoh: Buruh Harian Lepas",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "address",
+      "label": "Alamat lengkap",
+      "fieldType": "multiline",
+      "placeholder": "Jalan, nomor rumah, blok",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "purpose",
+      "label": "Keperluan bantuan",
+      "fieldType": "multiline",
+      "placeholder": "Contoh: Pengajuan KIP Kuliah / BPJS PBI / Bantuan Sosial",
+      "required": true,
+      "options": null
+    }
+  ],
+  "layout": {
+    "headerTitle": "",
+    "headerSubtitle": "",
+    "headerAddress": "",
+    "documentTitle": "SURAT KETERANGAN TIDAK MAMPU",
+    "introText": "Yang bertanda tangan di bawah ini Ketua RT {{rtNumber}} / RW {{rwNumber}} Kelurahan/Desa {{villageName}} Kecamatan {{districtName}} {{cityName}}, menerangkan bahwa warga tersebut di bawah ini tergolong keluarga kurang mampu:",
+    "closingText": "Demikian surat keterangan ini dibuat dengan sebenarnya sebagai bahan pertimbangan instansi terkait.",
+    "signatureTitle": "",
+    "cityLabel": ""
+  }
+}

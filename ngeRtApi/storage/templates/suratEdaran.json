@@ -1,0 +1,49 @@
+{
+  "code": "suratEdaran",
+  "name": "Surat Edaran / Pengumuman",
+  "description": "Pemberitahuan resmi iuran warga, jadwal ronda, atau kerja bakti",
+  "fields": [
+    {
+      "key": "letterDate",
+      "label": "Tanggal surat",
+      "fieldType": "text",
+      "placeholder": "Contoh: 4 Desember 2026",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "subject",
+      "label": "Perihal pengumuman",
+      "fieldType": "text",
+      "placeholder": "Contoh: Jadwal Kerja Bakti Lingkungan",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "announcementBody",
+      "label": "Isi pemberitahuan",
+      "fieldType": "multiline",
+      "placeholder": "Tuliskan detail informasi atau imbauan kepada warga",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "effectiveDate",
+      "label": "Waktu pelaksanaan (opsional)",
+      "fieldType": "text",
+      "placeholder": "Contoh: Minggu, 13 Desember 2026 pukul 07.00 WIB",
+      "required": false,
+      "options": null
+    }
+  ],
+  "layout": {
+    "headerTitle": "",
+    "headerSubtitle": "",
+    "headerAddress": "",
+    "documentTitle": "SURAT EDARAN",
+    "introText": "Kepada Yth. Seluruh Warga RT {{rtNumber}} / RW {{rwNumber}} Kelurahan/Desa {{villageName}}.",
+    "closingText": "Demikian pemberitahuan ini kami sampaikan untuk menjadi perhatian bersama. Atas kerja samanya kami ucapkan terima kasih.",
+    "signatureTitle": "",
+    "cityLabel": ""
+  }
+}

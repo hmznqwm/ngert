@@ -1,0 +1,81 @@
+{
+  "code": "suratDomisili",
+  "name": "Surat Keterangan Domisili",
+  "description": "Keterangan tempat tinggal warga tetap maupun pendatang sementara",
+  "fields": [
+    {
+      "key": "letterDate",
+      "label": "Tanggal surat",
+      "fieldType": "text",
+      "placeholder": "Contoh: 4 Desember 2026",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "fullName",
+      "label": "Nama lengkap",
+      "fieldType": "text",
+      "placeholder": "Sesuai KTP/identitas",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "nik",
+      "label": "NIK",
+      "fieldType": "number",
+      "placeholder": "16 digit NIK",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "birthPlaceDate",
+      "label": "Tempat, tanggal lahir",
+      "fieldType": "text",
+      "placeholder": "Contoh: Surabaya, 20 Agustus 1995",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "gender",
+      "label": "Jenis kelamin",
+      "fieldType": "select",
+      "placeholder": "Pilih jenis kelamin",
+      "required": true,
+      "options": ["Laki-laki", "Perempuan"]
+    },
+    {
+      "key": "domicileStatus",
+      "label": "Status tempat tinggal",
+      "fieldType": "select",
+      "placeholder": "Pilih status",
+      "required": true,
+      "options": ["Warga Tetap", "Pendatang / Kontrak"]
+    },
+    {
+      "key": "address",
+      "label": "Alamat domisili saat ini",
+      "fieldType": "multiline",
+      "placeholder": "Jalan, nomor rumah, blok",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "purpose",
+      "label": "Keperluan",
+      "fieldType": "multiline",
+      "placeholder": "Contoh: Persyaratan administrasi pekerjaan / sekolah",
+      "required": true,
+      "options": null
+    }
+  ],
+  "layout": {
+    "headerTitle": "",
+    "headerSubtitle": "",
+    "headerAddress": "",
+    "documentTitle": "SURAT KETERANGAN DOMISILI",
+    "introText": "Yang bertanda tangan di bawah ini Ketua RT {{rtNumber}} / RW {{rwNumber}} Kelurahan/Desa {{villageName}} Kecamatan {{districtName}} {{cityName}}, menerangkan dengan sebenarnya bahwa:",
+    "closingText": "Adalah benar berdomisili di wilayah kami. Demikian surat keterangan domisili ini dibuat untuk dipergunakan sebagaimana mestinya.",
+    "signatureTitle": "",
+    "cityLabel": ""
+  }
+}

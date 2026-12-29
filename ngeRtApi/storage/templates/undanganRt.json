@@ -1,0 +1,73 @@
+{
+  "code": "undanganRt",
+  "name": "Surat Undangan Warga",
+  "description": "Undangan rapat rutin warga, kerja bakti, atau kegiatan lingkungan RT/RW",
+  "fields": [
+    {
+      "key": "letterDate",
+      "label": "Tanggal surat",
+      "fieldType": "text",
+      "placeholder": "Contoh: 4 Desember 2026",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "eventDay",
+      "label": "Hari acara",
+      "fieldType": "text",
+      "placeholder": "Contoh: Minggu",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "eventDate",
+      "label": "Tanggal acara",
+      "fieldType": "text",
+      "placeholder": "Contoh: 12 Desember 2026",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "startTime",
+      "label": "Jam mulai",
+      "fieldType": "text",
+      "placeholder": "Contoh: 19.00",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "endTime",
+      "label": "Jam selesai",
+      "fieldType": "text",
+      "placeholder": "Contoh: Selesai",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "location",
+      "label": "Tempat",
+      "fieldType": "multiline",
+      "placeholder": "Contoh: Balai RT / Rumah Ketua RT",
+      "required": true,
+      "options": null
+    },
+    {
+      "key": "agenda",
+      "label": "Acara",
+      "fieldType": "multiline",
+      "placeholder": "Contoh: Musyawarah Warga & Kerja Bakti",
+      "required": true,
+      "options": null
+    }
+  ],
+  "layout": {
+    "headerTitle": "",
+    "headerSubtitle": "",
+    "headerAddress": "",
+    "documentTitle": "UNDANGAN",
+    "introText": "Dalam rangka menjalin dan mempererat silaturahmi serta koordinasi warga RT {{rtNumber}} / RW {{rwNumber}}, kami mengharapkan kehadiran Bapak/Ibu/Saudara pada:",
+    "closingText": "Demikian undangan ini kami sampaikan, atas perhatian dan kehadiran Bapak/Ibu/Saudara diucapkan terima kasih.",
+    "signatureTitle": "",
+    "cityLabel": ""
+  }
+}
